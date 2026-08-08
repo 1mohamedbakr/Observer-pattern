@@ -1,0 +1,10 @@
+**Observer Pattern Structure:**
+
+1. `Observer` → defines the `update()` method.
+2. `Phone` and `Mail` → implement `Observer`.
+3. `Subject` → stores the observers in a list.
+4. `Subject.addObserver()` → adds an observer.
+5. `Subject.removeObserver()` → removes an observer.
+6. `Subject.notifyObservers()` → notifies all observers.
+7. The observers are added to the Subject.
+8. When the Subject changes, all registered observers receive the update.
