@@ -1,19 +1,32 @@
-import Observer.Mail;
-import Observer.Phone;
-import Observer.WeatherPlace;
+import ObsrverWeather.Mail;
+import ObsrverWeather.Phone;
+import ObsrverWeather.WeatherPlace;
+import SubscribeAndNotify.FirstUser;
+import SubscribeAndNotify.SecondUser;
+import SubscribeAndNotify.SubscriberObserver;
+import SubscribeAndNotify.YouTubeChannel;
 
-void main() {
+public class Main {
+//    public static void main(String[] args) {
+//        Phone phone = new Phone();
+//        Mail mail= new Mail();
+//
+//        WeatherPlace weatherPlace= new WeatherPlace();
+//        weatherPlace.add(phone);
+//        weatherPlace.add(mail);
+//
+//        weatherPlace.notify(10);
+//
+//    }
+public static void main(String[] args) {
+    FirstUser firstUser = new FirstUser();
+    SecondUser secondUser= new SecondUser();
 
-    Mail mail= new Mail();
-    Phone phone= new Phone();
-    WeatherPlace weatherPlace=new WeatherPlace();
+    YouTubeChannel youTubeChannel= new YouTubeChannel();
+    youTubeChannel.add(firstUser);
+    youTubeChannel.add(secondUser);
 
-    weatherPlace.add(mail);
-
-    weatherPlace.add(phone);
-
-    weatherPlace.notify(20);
+    youTubeChannel.notify("10");
 
 }
-
-
+}

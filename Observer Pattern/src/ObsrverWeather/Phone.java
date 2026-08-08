@@ -1,4 +1,4 @@
-package Observer;
+package ObsrverWeather;
 
 public class Phone  implements Observer {
     @Override

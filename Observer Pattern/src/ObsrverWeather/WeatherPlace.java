@@ -1,4 +1,4 @@
-package Observer;
+package ObsrverWeather;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,6 +13,7 @@ public class WeatherPlace {
     public void remove(Observer observer) {
         observerList.remove(observer);
     }
+
     public void notify(float weather){
         for (Observer observer:observerList){
             observer.update(weather);

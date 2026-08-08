@@ -1,4 +1,4 @@
-package Observer;
+package ObsrverWeather;
 
 public class Mail implements Observer {
 
